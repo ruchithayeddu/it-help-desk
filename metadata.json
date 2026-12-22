@@ -1,0 +1,6 @@
+{
+  "name": "IT Helpdesk & Ticket Resolution Management System",
+  "description": "Enterprise IT service management platform with role-based Employee, Technician, and Manager dashboards, ticket lifecycle tracking, assignments, notifications, feedback, and downloadable PHP/MySQL XAMPP source package.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
